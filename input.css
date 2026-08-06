@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+li {
+    @apply hover:text-blue-700 relative before:content-[''] before:absolute before:w-0 before:h-1.25 before:bg-blue-700 before:bottom-0 before:rounded-2xl hover:before:w-full before:duration-75 w-fit
+}
+
+.card {
+    @apply w-75 h-auto m-5 rounded-2xl bg-blue-300 text-center capitalize
+}
+
+img {
+    @apply w-full h-50
+}
+
+p {
+    @apply p-5
+}
+
+h2 {
+    @apply text-[25px] font-bold
+}

@@ -1,0 +1,602 @@
+    <!doctype html>
+    <html>
+    <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>
+    tailwind.config = {
+      darkMode: "class"
+    }
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+  <body class="bg-white text-black dark:text-white cursor-pointer">
+<header
+  class="w-full fixed top-0 left-0 z-50 bg-slate-900/60 backdrop-blur-lg border-b border-white/10">
+
+<div class="max-w-6xl mx-auto px-5 py-1 h-13 flex items-center justify-between">
+    <!-- Logo -->
+   <div style="display:flex; align-items:center; gap:10px;">
+    <img src="image/logo.jpg" alt="Logo"
+         style="width:50px; height:50px; border-radius:50%; object-fit:cover;">
+
+   <span id="welcomeUser"
+class="text-white text-sm font-medium tracking-wide"></span>
+</div>
+    <nav class="w-full flex justify-end items-center">
+      <ul
+        class="sm:flex gap-10 absolute sm:static flex-col sm:flex-row bg-[#111827] sm:bg-transparent w-full sm:w-fit top-0 left-0 p-8 sm:p-0 h-screen sm:h-fit hidden text-[15px] font-medium">
+
+        <li class="close sm:hidden w-fit ml-auto text-white text-xl cursor-pointer">
+          <i class="fa-solid fa-x"></i>
+        </li>
+
+        <li><a href="#" class="text-gray-300 hover:text-blue-500 duration-300">Audiobooks</a></li>
+        <li class="relative group">
+    <a href="#" class="text-gray-300 hover:text-blue-500 duration-300">
+        Books
+    </a>
+
+    <ul class="absolute left-0 top-8 w-40 bg-[#93a7c3] rounded-b-md shadow-xl opacity-.2 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300">
+        <li><a href="#" class="block px-4 py-3 hover:bg-blue-600 hover:text-white rounded-t-lg">Fiction</a></li>
+        <li><a href="#" class="block px-4 py-3 hover:bg-blue-600 hover:text-white">Science</a></li>
+        <li><a href="#" class="block px-4 py-3 hover:bg-blue-600 hover:text-white">History</a></li>
+        <li><a href="#" class="block px-4 py-3 hover:bg-blue-600 hover:text-white">Business</a></li>
+        <li><a href="#" class="block px-4 py-3 hover:bg-blue-600 hover:text-white rounded-b-lg">Self Development</a></li>
+
+    </ul>
+</li>
+        <li><a href="#" class="text-gray-300 hover:text-blue-500 duration-300">Authore</a></li>
+        <li><a href="#" class="text-gray-300 hover:text-blue-500 duration-300">Best Sellers</a></li>
+
+      </ul>
+      <div class="flex items-center gap-6 ml-auto sm:ml-8 text-xl">
+        <div class="login cursor-pointer text-gray-300 hover:text-blue-500 duration-300">
+<div class="flex items-center gap-4">
+ 
+  <a id="loginBtn" href="login.html"
+  class="bg-amber-400 hover:bg-amber-500 text-black px-5 py-2 rounded-xl  text-sm font-semibold duration-300 shadow-md mr-5">
+    Login
+  </a>
+  <button id="logoutBtn" 
+  class="hidden bg-amber-400 hover:bg-amber-500 text-white px-4 py-1 rounded-lg text-sm  mr-5">
+    Logout
+  </button>
+</div>
+</div>
+        </div>
+       <div class="dark-mode cursor-pointertext-gray-300 hover:text-amber-400 mr-5">
+  <i class="fa-solid fa-moon"></i>
+</div>
+        <div class="bar sm:hidden cursor-pointer text-white text-2xl">
+          <i class="fa-solid fa-bars"></i>
+        </div>
+      </div>
+    </nav>
+  </div>
+
+</header>
+<!-- sec1 -->
+ <section class="relative h-screen overflow-hidden">
+    <video autoplay muted loop playsinline
+        class="absolute inset-0 w-full h-full object-cover">
+        <source src="image/14698501_1080_1920_25fps.mp4" type="video/mp4">
+    </video>
+    <div class="absolute inset-0 bg-black/10"></div>
+
+    <div class="relative z-10 h-full flex items-center justify-center mt-8  ">
+        <div class="flex flex-col items-center">
+   <div class="relative ">
+
+        <img src="image/har.jpg"
+            class="w-60 rounded-xl shadow-2xl hover:scale-105 duration-300">
+        <span
+            class="absolute bottom-0 left-1/2 -translate-x-1/2 bg-[#517892] text-white text-xs font-bold px-3 py-2 rounded-md">
+            Book of the Day
+        </span>
+
+    </div>
+    <div class="text-center">
+        <h2 class="text-white text-2xl font-bold mt-1">
+            الحرافيش
+        </h2>
+
+        <p class="text-gray-300 text-m mt-2">
+            Naguib Mahfouz
+        </p>
+
+        <div class="flex justify-center gap-5 mt-3 text-amber-400 text-m ">
+            <span>⭐ 4.9</span>
+            <span>🎧 5h 35m</span>
+        </div>
+
+        <button
+            class="mt-4 bg-[#517892] hover:bg-amber-400 text-white px-4 py-2 rounded-md text-sm font-semibold duration-300">
+            Listen Now
+        </button>
+
+    </div>
+
+</div>
+
+    </div>
+
+</section>
+<!-- sec2 -->
+<section class="py-20 bg-[#517892]  mt-5">
+    <div class="max-w-7xl  mx-auto px-6 text-center  ">
+        <h2 class="text-4xl font-bold text-white">
+            Busy? No time to read?
+        </h2>
+
+        <p class="mt-4 text-gray-300 text-lg">
+            Let books come to you. Listen anytime, anywhere.
+        </p>
+
+        <div class="mt-10 flex justify-center">
+            <div class="relative w-full max-w-xl">
+
+                <i class="fa-solid fa-magnifying-glass absolute left-5 top-1/2 -translate-y-1/2 text-gray-400"></i>
+
+                <input
+                    id="searchInput"
+                    type="text"
+                    placeholder="Search for a book or author..."
+                    class="w-full py-4 pl-14 pr-32 rounded-full bg-white text-black outline-none">
+
+                <button
+                  id="searchBtn"
+                    class="absolute right-2 top-1/2 -translate-y-1/2 bg-[#A69076] hover:bg-[#90745f] text-white px-6 py-2 rounded-full transition">
+                    Search
+                </button>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- sec3 book -->
+<section class="py-10 bg-[#F2F2F2]">
+    <div class="text-center mb-14">
+        <h2 class="text-3xl font-bold text-black">
+            Popular Audiobooks
+        </h2>
+        <p class="text-gray-400 mt-2">
+            Discover the most listened-to audiobooks this week.
+        </p>
+    </div>
+    <p id="searchMessage"class="hidden col-span-full text-center text-2xl font-semibold text-gray-600 py-20">
+        book not found 📚Coming soon!</p>
+    <div class="max-w-4xl h-230 mx-auto px-4 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"  >
+        <!-- card1 -->
+     <div class="book-card bg-[#1F2937] rounded-3xl overflow-hidden shadow-xl hover:-translate-y-2 duration-300"
+     data-title="Sugar Street"
+     data-author="Nagib Mahfouz">
+
+    <div class="h-60 flex items-center justify-center">
+        <img
+            src="image/sugar-street-1.jpg"
+            class="w-full max-h-full">
+    </div>
+
+    <div class="p-5">
+        <div class="flex justify-between items-start">
+            <div>
+                <h3 class="text-white text-xl font-bold">
+                    Sugar Street
+                </h3>
+                <p class="text-gray-400 text-sm">
+                    Nagib Mahfouz
+                </p>
+            </div>
+
+           <button class="favorite-btn text-white-500 text-2xl hover:scale-125 duration-300">
+    <i class="fa-regular fa-heart"></i>
+</button>
+        </div>
+
+        <div class="flex justify-between mt-5 text-[#A69076]">
+                    <div class="rating">
+                <i class="fa-regular fa-star star" data-rate="1"></i>
+                <i class="fa-regular fa-star star" data-rate="2"></i>
+                <i class="fa-regular fa-star star" data-rate="3"></i>
+                <i class="fa-regular fa-star star" data-rate="4"></i>
+                <i class="fa-regular fa-star star" data-rate="5"></i>
+            </div>
+            <span>🎧 5h 32m</span>
+        </div>
+
+        <button
+            class="w-full mt-6 bg-[#517892] hover:bg-[#8E745D] text-white py-3 rounded-xl font-semibold duration-300">
+            Listen Now
+        </button>
+    </div>
+
+</div>
+        
+        <!-- cerd2 -->
+     <div class=" book-card bg-[#1F2937] rounded-3xl overflow-hidden shadow-xl hover:-translate-y-2 duration-300"  data-title="The Wind Up"
+     data-author="Huroky Murikami">
+            <div class="h-60  flex items-center justify-center">
+    <img
+        src="image/mor018ee432-d59e-7690-bffd-f75e882b2b22.jpg"
+        class="w-full max-h-full">
+</div>
+            <div class="p-5">
+                <div class="flex justify-between items-start">
+                    <div>
+                        <h3 class="text-white text-xl font-bold">
+                            The Wind Up
+                        </h3>
+                        <p class="text-gray-400 text-sm">
+                            Huroky Murikami
+                        </p>
+                    </div>
+                                <button class="favorite-btn text-white-500 text-2xl hover:scale-125 duration-300">
+                            <i class="fa-regular fa-heart"></i>
+                            </button>
+                </div>
+                <div class="flex justify-between mt-5 text-[#A69076]">
+                                    <div class="rating">
+                        <i class="fa-regular fa-star star" data-rate="1"></i>
+                        <i class="fa-regular fa-star star" data-rate="2"></i>
+                        <i class="fa-regular fa-star star" data-rate="3"></i>
+                        <i class="fa-regular fa-star star" data-rate="4"></i>
+                        <i class="fa-regular fa-star star" data-rate="5"></i>
+                    </div>
+                    <span>🎧 7h 32m</span>
+                </div>
+                <button
+                    class="w-full mt-6 bg-[#517892] hover:bg-[#8E745D] text-white py-3 rounded-xl font-semibold duration-300">
+                    Listen Now
+                </button>
+            </div>
+        </div>
+        <!-- 3 -->
+            <div class="  book-card bg-[#1F2937] rounded-3xl overflow-hidden shadow-xl hover:-translate-y-2 duration-300" data-title="قواعد العشق الاربعون"
+data-author="أليف شافاك">
+            <div class="h-60  flex items-center justify-center">
+    <img
+        src="image/قواعد-العشق-الاربعون-.jpg"
+        class="w-full max-h-full">
+</div>
+            <div class="p-5">
+                <div class="flex justify-between items-start">
+                    <div>
+                        <h3 class="text-white text-xl font-bold">
+                          قواعد العشق الاربعون
+                        </h3>
+                        <p class="text-gray-400 text-sm">
+                           أليف شافاك
+                        </p>
+                    </div>
+                    <button class="favorite-btn text-white-500 text-2xl hover:scale-125 duration-300">
+                        <i class="fa-regular fa-heart"></i>
+                        </button>
+                </div>
+                <div class="flex justify-between mt-5 text-[#A69076]">
+                                <div class="rating">
+                <i class="fa-regular fa-star star" data-rate="1"></i>
+                <i class="fa-regular fa-star star" data-rate="2"></i>
+                <i class="fa-regular fa-star star" data-rate="3"></i>
+                <i class="fa-regular fa-star star" data-rate="4"></i>
+                <i class="fa-regular fa-star star" data-rate="5"></i>
+                </div>
+                    <span>🎧 6h 32m</span>
+                </div>
+                <button
+                    class="w-full mt-6 bg-[#517892] hover:bg-[#8E745D] text-white py-3 rounded-xl font-semibold duration-300">
+                    Listen Now
+                </button>
+
+            </div>
+
+        </div>
+        <!-- 4 -->
+        <div class=" book-card bg-[#1F2937] rounded-3xl overflow-hidden shadow-xl hover:-translate-y-2 duration-300" data-title="لاعب الشطرنج"
+data-author="Stefan Zweig">
+            <div class="h-60  flex items-center justify-center">
+    <img
+        src="image/OIP.jpg"
+        class="w-full max-h-full">
+</div>
+            <div class="p-5">
+                <div class="flex justify-between items-start">
+                    <div>
+                        <h3 class="text-white text-xl font-bold">
+                            لاعب الشطرنج
+                        </h3>
+                        <p class="text-gray-400 text-sm">
+                           Stefan Zeig
+                        </p>
+                    </div>
+                        <button class="favorite-btn text-white-500 text-2xl hover:scale-125 duration-300">
+                        <i class="fa-regular fa-heart"></i>
+                        </button>
+                </div>
+                <div class="flex justify-between mt-5 text-[#A69076]">
+                                    <div class="rating">
+                    <i class="fa-regular fa-star star" data-rate="1"></i>
+                    <i class="fa-regular fa-star star" data-rate="2"></i>
+                    <i class="fa-regular fa-star star" data-rate="3"></i>
+                    <i class="fa-regular fa-star star" data-rate="4"></i>
+                    <i class="fa-regular fa-star star" data-rate="5"></i>
+                </div>
+                    <span>🎧 2h 32m</span>
+                </div>
+<button
+                    class="w-full mt-6 bg-[#517892] hover:bg-[#8E745D] text-white py-3 rounded-xl font-semibold duration-300">
+                    Listen Now
+                </button>
+            </div>
+        </div>
+        <!-- 5 -->
+         <div class=" book-card bg-[#1F2937] rounded-3xl overflow-hidden shadow-xl hover:-translate-y-2 duration-300"data-title="جيرزاليم"
+data-author="سماح الجلوي">
+            <div class="h-60  flex items-center justify-center">
+    <img
+        src="image/OI1P.jpg"
+        class="w-full max-h-full">
+</div>
+            <div class="p-5">
+                <div class="flex justify-between items-start">
+                    <div>
+                        <h3 class="text-white text-xl font-bold">
+                           جيرزاليم
+                        </h3>
+                        <p class="text-gray-400 text-sm">
+                            سماح الجلوي
+                        </p>
+                    </div>
+                            <button class="favorite-btn text-white-500 text-2xl hover:scale-125 duration-300">
+                            <i class="fa-regular fa-heart"></i>
+                            </button>
+                </div>
+                <div class="flex justify-between mt-5 text-[#A69076]">
+                                <div class="rating">
+                    <i class="fa-regular fa-star star" data-rate="1"></i>
+                    <i class="fa-regular fa-star star" data-rate="2"></i>
+                    <i class="fa-regular fa-star star" data-rate="3"></i>
+                    <i class="fa-regular fa-star star" data-rate="4"></i>
+                    <i class="fa-regular fa-star star" data-rate="5"></i>
+                </div>
+                    <span>🎧 4h 32m</span>
+                </div>
+               <button
+                    class="w-full mt-6 bg-[#517892] hover:bg-[#8E745D] text-white py-3 rounded-xl font-semibold duration-300">
+                    Listen Now
+                </button>
+            </div>
+        </div> 
+        <!-- 6 -->
+           <div class=" book-card bg-[#1F2937] rounded-3xl overflow-hidden shadow-xl hover:-translate-y-2 duration-300" data-title="1Q84"
+data-author="Haruki Murakami">
+            <div class="h-60  flex items-center justify-center">
+    <img
+        src="image/1q84image2.jpg"
+        class="w-full max-h-full">
+</div>
+            <div class="p-5">
+                <div class="flex justify-between items-start">
+                    <div>
+                        <h3 class="text-white text-xl font-bold">
+                            1Q84
+                        </h3>
+                        <p class="text-gray-400 text-sm">
+                            Huroky Murikami
+                        </p>
+                    </div>
+                        <button class="favorite-btn text-white-500 text-2xl hover:scale-125 duration-300">
+                        <i class="fa-regular fa-heart"></i>
+                        </button>
+                </div>
+                <div class="flex justify-between mt-5 text-[#A69076]">
+                                        <div class="rating">
+                        <i class="fa-regular fa-star star" data-rate="1"></i>
+                        <i class="fa-regular fa-star star" data-rate="2"></i>
+                        <i class="fa-regular fa-star star" data-rate="3"></i>
+                        <i class="fa-regular fa-star star" data-rate="4"></i>
+                        <i class="fa-regular fa-star star" data-rate="5"></i>
+                    </div>
+                    <span>🎧 5h 0m</span>
+                </div>
+                <button
+                    class="w-full mt-6 bg-[#517892] hover:bg-[#8E745D] text-white py-3 rounded-xl font-semibold duration-300">
+                    Listen Now
+                </button>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- sec                                                      -->
+ <section class="relative overflow-hidden   shadow-lg h-[60vh]">
+    <div class="absolute inset-0 bg-cover bg-center bg-fixed z-0"
+        style="background-image: url('image/5a61a5eff3dff000d4b16c31461b00797ec81fa3.jpg');">
+    </div>
+    <div class="absolute bottom-0 left-0 w-full z-10 ">
+        <div class="bg-[rgba(60,50,40,0.75)] text-white text-center p-6">
+            <h2 class="text-3xl font-bold text-[#f5f5dc] drop-shadow-md">
+                Egypt's Literary Voices
+            </h2>
+        </div>
+    </div>
+</section>
+<section class="max-w-5xl mx-auto py-12 px-4">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 justify-center h-[470px]">
+        <div class="group rounded-2xl overflow-hidden shadow-xl relative">
+            <img src="image/Naguib_Mahfouz_(photo_improved_by_AI).jpg"
+                class="w-full h-[520px] object-cover transition-transform duration-500 group-hover:scale-105">
+
+            <div class="absolute inset-0 bg-black/35 flex flex-col justify-between p-5">
+                <div>
+                    <h6 class="text-xl font-bold">
+                        In Memory of a Literary Legend
+                    </h6>
+                    <p class="mt-1">
+                        Dec, 1911 - Aug, 2006
+                    </p>
+                </div>
+                <div>
+                    <img src="image/Naguib_Mahfouz_(photo_improved_by_AI).jpg"
+                        class="w-28 h-28 rounded-full border-4 border-white object-contain">
+                    <p class="mt-3 font-bold text-lg">
+                        Naguib Mahfouz
+                    </p>
+                    <p class="text-gray-200">
+                        Nobel Laureate Author
+                    </p>
+                </div>
+            </div>
+        </div>
+            <div class="group rounded-2xl overflow-hidden shadow-xl relative">
+                                <img src="image/R.jpg"
+                class="w-full h-[520px] object-cover transition-transform duration-500 group-hover:scale-105">
+
+            <div class="absolute inset-0 bg-black/35 flex flex-col justify-between p-5">
+                <div>
+                    <h6 class="text-xl font-bold">
+                        In Memory of a Literary Legend
+                    </h6>
+                    <p class="mt-1">
+                        Mar ,1914 - Apr,1979
+                    </p>
+                </div>
+                <div>
+                    <img src="image/R.jpg"
+                        class="w-28 h-28 rounded-full border-4 border-white object-contain">
+                    <p class="mt-3 font-bold text-lg">
+                        Youssef Ezz-Eldin Issa
+                   </p>
+                    <p class="text-gray-200">
+                       Author & professor
+                    </p>
+                </div>
+            </div>
+        </div>
+          <div class="group rounded-2xl overflow-hidden shadow-xl relative">
+            <img src="image/www-St-Takla-org--Abbas-Mahmoud-El-Akkad.jpg"
+                class="w-full h-[520px] object-cover transition-transform duration-500 group-hover:scale-105">
+
+            <div class="absolute inset-0 bg-black/35 flex flex-col justify-between p-5">
+                <div>
+                    <h6 class="text-xl font-bold">
+                        In Memory of a Literary Legend
+                    </h6>
+                    <p class="mt-1">
+                        Jun ,1889 - Mar,1964
+                    </p>
+                </div>
+                <div>
+                    <img src="image/www-St-Takla-org--Abbas-Mahmoud-El-Akkad.jpg"
+                        class="w-28 h-28 rounded-full border-4 border-white object-contain">
+                    <p class="mt-3 font-bold text-lg">
+                        Abbas El-Akkad
+                   </p>
+                    <p class="text-gray-200">
+                       Writer & Thinker
+                    </p>
+                </div>
+            </div>
+        </div>
+        
+
+    </div>
+</section>
+
+<!-- done -->
+<!--  -->
+    <div class="border-t mt-20"></div>
+<footer class="bg-white py-8">
+
+    <div class="max-w-6xl mx-auto px-6">
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+
+            <!-- Company -->
+            <div>
+                <h3 class="text-[11px] uppercase tracking-[2px] text-gray-500 mb-3">
+                    Company
+                </h3>
+
+                <ul class="space-y-2 text-base text-gray-900">
+                    <li><a href="#" class="hover:text-blue-500 duration-300">About</a></li>
+                    <li><a href="#" class="hover:text-blue-500 duration-300">Careers</a></li>
+                    <li><a href="#" class="hover:text-blue-500 duration-300">Investors</a></li>
+                    <li><a href="#" class="hover:text-blue-500 duration-300">Press</a></li>
+                    <li><a href="#" class="hover:text-blue-500 duration-300">Sustainability</a></li>
+                    <li><a href="#" class="hover:text-blue-500 duration-300">Accessibility statement</a></li>
+                    <li><a href="#" class="hover:text-blue-500 duration-300">Whistleblow</a></li>
+                </ul>
+            </div>
+
+            <!-- Explore -->
+            <div>
+                <h3 class="text-[11px] uppercase tracking-[2px] text-gray-500 mb-3">
+                    Explore
+                </h3>
+
+                <ul class="space-y-2 text-base text-gray-900">
+                    <li><a href="#" class="hover:text-blue-500 duration-300">Search</a></li>
+                    <li><a href="#" class="hover:text-blue-500 duration-300">Books</a></li>
+                    <li><a href="#" class="hover:text-blue-500 duration-300">Book series</a></li>
+                    <li><a href="#" class="hover:text-blue-500 duration-300">Storytel Originals</a></li>
+                    <li><a href="#" class="hover:text-blue-500 duration-300">Authors</a></li>
+                    <li><a href="#" class="hover:text-blue-500 duration-300">Narrators</a></li>
+                </ul>
+            </div>
+
+            <!-- Useful Links -->
+            <div>
+                <h3 class="text-[11px] uppercase tracking-[2px] text-gray-500 mb-3">
+                    Useful Links
+                </h3>
+
+                <ul class="space-y-2 text-base text-gray-900">
+                    <li><a href="#" class="hover:text-blue-500 duration-300">Contact and help</a></li>
+                    <li><a href="#" class="hover:text-blue-500 duration-300">Redeem Giftcard</a></li>
+                </ul>
+            </div>
+
+            <!-- Language -->
+            <div>
+                <h3 class="text-[11px] uppercase tracking-[2px] text-gray-500 mb-3">
+                    Language and Region
+                </h3>
+
+                <div class="space-y-2 text-base text-gray-900">
+
+                    <div class="flex items-center gap-2">
+                        <i class="fa-solid fa-globe text-lg"></i>
+                        <span>English</span>
+                    </div>
+
+                    <div class="flex items-center gap-2">
+                        <i class="fa-solid fa-location-dot text-lg"></i>
+                        <span>International</span>
+                    </div>
+
+                </div>
+
+                <div class="mt-6 space-y-2">
+                    <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"
+                        class="w-32" alt="App Store">
+
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg"
+                        class="w-32" alt="Google Play">
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>
+<!-- سثؤ -->
+    <script src="script.js"></script>
+
+    </body>
+    </html>
